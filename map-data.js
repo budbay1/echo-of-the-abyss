@@ -88,6 +88,15 @@ window.campaignMapData = {
         "y": 260
       },
       "precision": "Schematic forest location; exact coordinates unknown"
+    },
+    "orchard": {
+      "name": "The abandoned orchard",
+      "region": "mistledale",
+      "world": {
+        "x": 925,
+        "y": 266
+      },
+      "precision": "Schematic forest location; exact coordinates unknown"
     }
   },
   "chapters": [
@@ -102,6 +111,10 @@ window.campaignMapData = {
     {
       "id": "session-01",
       "name": "Session 1: The Price of Passage"
+    },
+    {
+      "id": "session-02",
+      "name": "Session 2: The Orchard That Bears Glass"
     }
   ],
   "contextCities": [
@@ -264,9 +277,9 @@ window.campaignMapData = {
       "locationId": "ashabenford"
     },
     {
-      "id": "party",
-      "name": "The party’s last known location",
-      "type": "party",
+      "id": "bandit-roadblock",
+      "name": "The bandit roadblock",
+      "type": "event",
       "x": 910,
       "y": 310,
       "anchor": [
@@ -274,7 +287,7 @@ window.campaignMapData = {
         285
       ],
       "precision": "Briarfall trail · approximate forest location",
-      "summary": "After three days on the Moonsea Ride, the party entered Cormanthor on day four. Session 1 ends at a bandit roadblock on the Briarfall trail after combat and looting. Exact location is not established.",
+      "summary": "The party defeated three bandits on the Briarfall trail. The swordsman who demanded the toll escaped.",
       "sessions": [
         "session-01"
       ],
@@ -289,6 +302,57 @@ window.campaignMapData = {
         "yndrial"
       ],
       "locationId": "briarfall-trail"
+    },
+    {
+      "id": "orchard",
+      "name": "The Orchard That Bears Glass",
+      "type": "place",
+      "x": 969,
+      "y": 358,
+      "precision": "Approximate · Cormanthor; schematic placement",
+      "summary": "The party discovered an abandoned orchard, fragile glass insect traps, a foul well and a botanist’s journal. Both swarms were defeated.",
+      "sessions": [
+        "session-02"
+      ],
+      "entries": [
+        "orchard",
+        "briarfall"
+      ],
+      "characters": [
+        "juan",
+        "caelen",
+        "takina",
+        "yndrial"
+      ],
+      "locationId": "orchard"
+    },
+    {
+      "id": "party",
+      "name": "The party’s last known location",
+      "type": "party",
+      "x": 990,
+      "y": 405,
+      "anchor": [
+        969,
+        358
+      ],
+      "precision": "Abandoned orchard · approximate forest location",
+      "summary": "Session 2 ends at the abandoned orchard in Cormanthor. Briarfall remains undiscovered; the party’s exact location is unknown.",
+      "sessions": [
+        "session-02"
+      ],
+      "entries": [
+        "orchard",
+        "briarfall",
+        "blackthorn"
+      ],
+      "characters": [
+        "juan",
+        "caelen",
+        "takina",
+        "yndrial"
+      ],
+      "locationId": "orchard"
     }
   ]
 };

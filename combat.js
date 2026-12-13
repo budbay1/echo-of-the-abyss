@@ -2,7 +2,9 @@
 const combatRecords = [
   {id:'s01-01',session:'session-01',character:'takina',enemy:'Bandit',method:'Redirected missile',detail:'Caught an incoming missile and hurled it into the blinded bandit behind the logs.',assist:'Yndrial blinded the target.'},
   {id:'s01-02',session:'session-01',character:'caelen',enemy:'Bandit',method:'Dissonant Whispers',detail:'The bandit who wounded Takina collapsed under Caelen’s spell.',assist:''},
-  {id:'s01-03',session:'session-01',character:'takina',enemy:'Bandit',method:'Longbow',detail:'The lookout fell from the watchtower after Takina’s bowshot.',assist:'Caelen supplied Bardic Inspiration.'}
+  {id:'s01-03',session:'session-01',character:'takina',enemy:'Bandit',method:'Longbow',detail:'The lookout fell from the watchtower after Takina’s bowshot.',assist:'Caelen supplied Bardic Inspiration.'},
+  {id:'s02-01',session:'session-02',character:'takina',enemy:'Swarm of Rats',method:'Unarmed strike',detail:'Finished off the remaining rats near the ruined orchard wagon.',assist:'The party helped reduce the swarm.'},
+  {id:'s02-02',session:'session-02',character:'takina',enemy:'Swarm of Insects',method:'Unarmed strike',detail:'Dispatched the last hornet after the party reduced the swarm.',assist:'The party helped reduce the swarm.'}
 ];
 const combatState = {session:'all',character:'all',enemy:'all',group:'character'};
 function combatFilter(records,state){return records.filter(r=>(state.session==='all'||r.session===state.session)&&(state.character==='all'||r.character===state.character)&&(state.enemy==='all'||r.enemy===state.enemy));}

@@ -83,5 +83,50 @@
       "3": 1,
       "5": 2
     }
+  },
+  {
+    "id": "session-02",
+    "title": "The Orchard That Bears Glass",
+    "date": null,
+    "kind": "Session 2",
+    "eyebrow": "Into Cormanthor",
+    "description": "An abandoned orchard, strange glass bulbs, and a neglected well lead the party into an unexpected encounter as their search for Briarfall continues.",
+    "paragraphs": [
+      "Leaving the fallen tree and the defeated bandits behind, the party continues its search for Briarfall. The swordsman who had demanded the toll remains at large. The old logging trail becomes increasingly difficult to follow as the forest closes in around it. The companions travel east without finding any sign of the settlement, then turn southeast.",
+      "After several more miles, they arrive at a neglected orchard surrounding the remains of an old farmhouse. Small glass bulbs hang from the branches, their contents catching the sunlight in flashes of blue and green. Takina examines one of the bulbs but cannot determine what it contains.",
+      "Nearby, the party encounters a traveler tending to an injured hand. He explains that he had been collecting the glass bulbs in the hope of selling them. One broke in his hand, while another fell into a nearby well, after which a swarm of insects emerged. The companions question him about Briarfall, but he has no knowledge of the logging camp. Having decided the orchard is too dangerous, he leaves with one of the bulbs still in his possession.",
+      "The party searches the ruined buildings and finds little of value at first. When Takina rounds a corner near the well, he attracts the attention of the insects. Juan soon notices a swarm of rats emerging from the surrounding brush. The two swarms pursue the adventurers through the ruins, forcing them to regroup around a broken wagon. Juan and Caelen attack with their weapons while Yndrial uses magic against the creatures. Caelen also throws one of the glass bulbs into the insects, killing several when its blue contents scatter. A second bulb shatters in his hand before he can throw it.",
+      "Working together, the companions gradually reduce both swarms. Takina finishes off the remaining rats before dispatching the last hornet. With the creatures dealt with, the party returns to investigating the property. The well contains foul, greenish water and broken glass, while a search of the ruined rooms turns up an old herbalism kit and a healing potion.",
+      "The most useful discovery is a deteriorating journal belonging to the orchard's former owner, a botanist. Alongside notes on rainfall and fruit production, it contains sketches of the glass bulbs and descriptions of an experimental botanical extract designed to attract and kill insects before they damage the fruit. The journal provides a likely explanation for the bulbs, though the party is unable to identify the precise substance or determine whether the experiment was successful.",
+      "The session ends at the orchard. Briarfall remains undiscovered, and the search for Almaes' two antiquities continues."
+    ],
+    "images": [
+      "assets/session-02-orchard.webp",
+      "assets/session-02-orchard-battle.webp",
+      "assets/session-02-botanists-journal.webp"
+    ],
+    "characters": [
+      "takina",
+      "yndrial",
+      "juan",
+      "caelen"
+    ],
+    "entries": [
+      "orchard",
+      "briarfall",
+      "blackthorn",
+      "almaes"
+    ],
+    "downs": {
+      "Takina": 2,
+      "Caelen": 0,
+      "Juan Senna": 0,
+      "Yndrial": 0
+    },
+    "imagePlacements": {
+      "3": 1,
+      "5": 2
+    },
+    "mapPin": "orchard"
   }
 ]
